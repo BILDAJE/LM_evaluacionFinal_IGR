@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>AutoRutas S.L</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Formulario Para Nuevos Vehiculos </h1>
+
+<h2>AUTO RUTAS S.L</h2>
+
+<div class="container">
+<div class="formulario">
+
+<h3>Registrar vehículo</h3>
+
+<form onsubmit="return false">
+
+	<label>Matrícula <input type ="text" id ="matricula"> </label>
+<br><br>
+
+	<label>Modelo <input type = "text" id = "modelo"> </label>
+<br><br>
+
+	<label>Precio por día <input type = "number" id = "precio" min = "0"> </label>
+<br><br>
+
+	<label>Última ITV <input type="date" id="itv"> </label>
+<br><br>
+
+	<button onclick="agregarVehiculo()">Añadir a la Flota</button>
+
+</form>
+</div>
+
+
+<div class="tabla">
+
+<h3>Flota</h3>
+
+<button onclick="filtro(0)">Toda la flota</button>
+<button onclick="filtro(1)">Coches Premium</button>
+<button onclick="filtro(2)">Alerta ITV</button>
+
+<table border="1">
+
+<thead>
+<tr>
+<th>Matrícula</th>
+<th>Modelo</th>
+<th>Precio</th>
+<th>Última ITV</th>
+<th>Acciones</th>
+</tr>
+</thead>
+
+<tbody id="tablaCoches"></tbody>
+
+</table>
+
+</div>
+
+<div class="total">
+
+<h3>Ingreso Máximo Diario</h3>
+<p id="total"></p>
+
+</div>
+</div>
+
+<script src="UTILS_FLOTA.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
+
+
